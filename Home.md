@@ -1,1 +1,1 @@
-Welcome to the datatrue-misc wiki!
+Welcome to the datatrue-api-typescript wiki!
